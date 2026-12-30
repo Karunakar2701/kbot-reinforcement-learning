@@ -2,6 +2,7 @@
 import mujoco
 import mujoco.viewer
 
+# Update this with the absolute path to your MJCF model file.
 xml_path = "/home/karunakar/mujoco_project/assets/robot_view.mjcf"
 
 model = mujoco.MjModel.from_xml_path(xml_path)
