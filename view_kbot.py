@@ -2,7 +2,7 @@
 import mujoco
 import mujoco.viewer
 
-xml_path = "/home/karunakar/mujoco_project/kscale-assets-lfs/kbot-v2/robot_view.mjcf"
+xml_path = "/home/karunakar/mujoco_project/assets/robot_view.mjcf"
 
 model = mujoco.MjModel.from_xml_path(xml_path)
 data = mujoco.MjData(model)
